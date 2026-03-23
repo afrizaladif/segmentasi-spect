@@ -1,0 +1,12 @@
+===== QA REPORT =====
+
+Total DICOM           : 103
+Total Mask            : 100
+Total pasangan        : 100
+Data valid            : 99
+
+Shape mismatch        : 1
+Mask kosong           : 0
+
+===== KESIMPULAN =====
+Dataset PERLU perbaikan
